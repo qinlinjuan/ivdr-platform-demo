@@ -39,6 +39,15 @@
 6. **不编造**：国内注册证号、注册允收阈值、TDM 专属欧盟指南均为空/待补；专利库为占位示例，非 FTO 结论。
 7. **环孢霉素溯源链**：定值方案已确认，但一级参考物质证书与赋值结果待补，不宣称"溯源链已完成"。
 
+## 部署说明
+
+站点托管在 GitHub Pages 项目站，URL 带 `/ivdr-platform-demo/` 子路径。已做两处关键配置，重建时不要遗漏：
+
+1. `next.config.mjs` 中的 `basePath: '/ivdr-platform-demo'` 与 `assetPrefix: '/ivdr-platform-demo/'`，确保站内链接与 `_next` 资源指向子路径。
+2. `gh-pages` 分支根目录的 `.nojekyll` 空文件，防止 Jekyll 忽略 `_next/` 等下划线开头的目录（否则 CSS/JS 全部 404）。
+
+若部署到根路径托管（Nginx / OSS 根目录 / 自定义域名根），需移除这两项配置并重新构建。
+
 ## 本地运行
 
 ```bash

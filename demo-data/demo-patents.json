@@ -1,0 +1,124 @@
+{
+  "patents": [
+    {
+      "id": "P-EXAMPLE-01",
+      "patentNo": "US 示例-待替换",
+      "titleCn": "用于免疫抑制剂测定的胶乳颗粒及其方法",
+      "titleEn": "Latex particles for immunosuppressant assay and methods thereof",
+      "applicant": "Roche Diagnostics",
+      "region": "US",
+      "filedAt": "2015-03-01",
+      "publishedAt": "2016-09-15",
+      "legalStatus": "unknown",
+      "legalStatusCheckedAt": "2026-10-27",
+      "summaryCn": "【占位示例，非真实检索结果】示例记录。涉及抗体包被胶乳颗粒在免疫抑制剂均相免疫测定中的使用，与本项目胶乳比浊法的关键物料（抗体包被胶乳颗粒）方向相关。正式检索后替换本条。",
+      "relevance": "high",
+      "relevanceReason": "直接涉及抗体包被胶乳颗粒这一本项目关键物料的制备与使用。",
+      "relatedProductIds": [
+        "tacrolimus",
+        "sirolimus",
+        "mpa",
+        "cyclosporine"
+      ],
+      "innovationHint": null,
+      "sourceUrl": "https://www.uspto.gov/",
+      "searchQuery": "(tacrolimus OR sirolimus OR mycophenolic) AND latex AND immunoturbidimetric",
+      "isDemo": true
+    },
+    {
+      "id": "P-EXAMPLE-02",
+      "patentNo": "EP 示例-待替换",
+      "titleCn": "全血样本前处理方法及其在治疗药物监测中的应用",
+      "titleEn": "Whole blood sample pretreatment for therapeutic drug monitoring",
+      "applicant": "Abbott Laboratories",
+      "region": "EP",
+      "filedAt": "2013-07-01",
+      "publishedAt": "2015-01-22",
+      "legalStatus": "unknown",
+      "legalStatusCheckedAt": "2026-10-27",
+      "summaryCn": "【占位示例，非真实检索结果】示例记录。涉及全血样本的裂解与萃取前处理，与本项目样本前处理环节（全血裂解/萃取、EDTA 抗凝）相关。正式检索后替换本条。",
+      "relevance": "medium",
+      "relevanceReason": "涉及全血前处理这一本项目生产与实验的关键环节，但方法路径可能不同。",
+      "relatedProductIds": [
+        "tacrolimus",
+        "sirolimus",
+        "cyclosporine"
+      ],
+      "innovationHint": null,
+      "sourceUrl": "https://worldwide.espacenet.com/",
+      "searchQuery": "(immunosuppressant) AND (lysis OR extraction) AND \"whole blood\"",
+      "isDemo": true
+    },
+    {
+      "id": "P-EXAMPLE-03",
+      "patentNo": "CN 示例-待替换",
+      "titleCn": "一种降低免疫抑制剂代谢物交叉反应的抗体筛选方法",
+      "titleEn": "Method for screening antibodies with reduced metabolite cross-reactivity",
+      "applicant": "Siemens Healthineers",
+      "region": "CN",
+      "filedAt": "2018-05-01",
+      "publishedAt": "2019-11-20",
+      "legalStatus": "unknown",
+      "legalStatusCheckedAt": "2026-10-27",
+      "summaryCn": "【占位示例，非真实检索结果】示例记录。涉及降低抗体对代谢物交叉反应的筛选方法，与本项目第 7.4 节干扰实验和交叉反应评价方向相关。正式检索后替换本条。",
+      "relevance": "medium",
+      "relevanceReason": "交叉反应是 TDM 试剂的核心风险点，方向相关但为方法类专利。",
+      "relatedProductIds": [
+        "tacrolimus",
+        "sirolimus",
+        "cyclosporine"
+      ],
+      "innovationHint": null,
+      "sourceUrl": "https://pss-system.cponline.cnipa.gov.cn/",
+      "searchQuery": "免疫抑制剂 AND 交叉反应 AND 抗体",
+      "isDemo": true
+    },
+    {
+      "id": "P-EXAMPLE-04",
+      "patentNo": "WO 示例-待替换",
+      "titleCn": "具有改进批间一致性的校准品组合物",
+      "titleEn": "Calibrator composition with improved lot-to-lot consistency",
+      "applicant": "Thermo Fisher Scientific",
+      "region": "WO",
+      "filedAt": "2016-10-01",
+      "publishedAt": "2018-04-11",
+      "legalStatus": "unknown",
+      "legalStatusCheckedAt": "2026-10-27",
+      "summaryCn": "【占位示例，非真实检索结果】示例记录。涉及校准品组合物与批间一致性，与本项目第 7.8 节溯源链和批间桥接（bridging）相关。正式检索后替换本条。",
+      "relevance": "low",
+      "relevanceReason": "校准品批间一致性方向相关，但与本项目溯源链设计的关联度较低。",
+      "relatedProductIds": [
+        "tacrolimus",
+        "sirolimus",
+        "mpa",
+        "cyclosporine"
+      ],
+      "innovationHint": null,
+      "sourceUrl": "https://patentscope.wipo.int/",
+      "searchQuery": "calibrator AND \"lot-to-lot\" AND immunosuppressant",
+      "isDemo": true
+    },
+    {
+      "id": "P-EXAMPLE-05",
+      "patentNo": "US 示例-待替换",
+      "titleCn": "治疗药物监测中的霉酚酸检测方法",
+      "titleEn": "Detection method for mycophenolic acid in therapeutic drug monitoring",
+      "applicant": "Danaher / Beckman Coulter",
+      "region": "US",
+      "filedAt": "2017-02-01",
+      "publishedAt": "2018-08-30",
+      "legalStatus": "unknown",
+      "legalStatusCheckedAt": "2026-10-27",
+      "summaryCn": "【占位示例，非真实检索结果】示例记录。涉及霉酚酸的 TDM 检测方法，与本项目霉酚酸产品直接同类。正式检索后替换本条。",
+      "relevance": "high",
+      "relevanceReason": "与本项目霉酚酸产品为同类检测方法，属竞品直接相关专利。",
+      "relatedProductIds": [
+        "mpa"
+      ],
+      "innovationHint": null,
+      "sourceUrl": "https://www.uspto.gov/",
+      "searchQuery": "mycophenolic AND (assay OR turbidimetric OR latex)",
+      "isDemo": true
+    }
+  ]
+}

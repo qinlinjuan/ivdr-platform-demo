@@ -1,0 +1,147 @@
+{
+  "products": [
+    {
+      "id": "tacrolimus",
+      "nameCn": "他克莫司",
+      "nameEn": "Tacrolimus",
+      "abbreviations": [
+        "FK506"
+      ],
+      "methodology": "胶乳比浊法（乳胶增强免疫比浊法）",
+      "reactionMode": null,
+      "sampleTypes": [
+        "EDTA 抗凝全血"
+      ],
+      "intendedUse": "用于定量测定人EDTA 抗凝全血中的他克莫司（Tacrolimus）浓度，采用胶乳比浊法（乳胶增强免疫比浊法）在适用于该方法的生化分析仪上运行。监测结果用于治疗药物监测（TDM），辅助临床评估移植受者的药物暴露水平，为给药剂量调整提供参考。预期用途全文以产品说明书（IFU）草稿为准。",
+      "instrumentModels": [
+        "全自动生化分析仪（主波长 500–600 nm，具体以 IFU 为准）"
+      ],
+      "measuringRange": "2.0 – 40.0 ng/mL",
+      "domesticCertNo": null,
+      "domesticCertHolder": null,
+      "domesticCertValidUntil": null,
+      "ivdrClass": "C",
+      "classificationRuleNo": "Rule 3(j)（IVDR 附录 VIII）",
+      "classificationRationale": "按 IVDR 附录 VIII Rule 3(j) 论证：本产品用于治疗药物浓度监测，错误结果可能导致危及生命的患者管理决策（移植排斥或药物毒性），故按 C 类推进。该限定条件是否成立须由公告机构确认；若不能成立，将回落至 Rule 6（B 类）。",
+      "classificationConfirmedByNb": false,
+      "mode": "legacy",
+      "currentStageId": "S2",
+      "nextMilestoneId": "M-S1-06",
+      "riskFlagIds": [
+        "RF-legacy",
+        "RF-trace-tacro",
+        "RF-nb"
+      ],
+      "notes": "2021 年 CE 的法规依据（IVDD 或 IVDR）待以证书原件核实；过渡期资格与 2028-12-31 节点均为条件性结论。",
+      "existingCeBasis": null,
+      "existingCeYear": null
+    },
+    {
+      "id": "sirolimus",
+      "nameCn": "雷帕霉素",
+      "nameEn": "Sirolimus",
+      "abbreviations": [
+        "西罗莫司",
+        "RAPA"
+      ],
+      "methodology": "胶乳比浊法（乳胶增强免疫比浊法）",
+      "reactionMode": null,
+      "sampleTypes": [
+        "EDTA 抗凝全血"
+      ],
+      "intendedUse": "用于定量测定人EDTA 抗凝全血中的雷帕霉素（Sirolimus）浓度，采用胶乳比浊法（乳胶增强免疫比浊法）在适用于该方法的生化分析仪上运行。监测结果用于治疗药物监测（TDM），辅助临床评估移植受者的药物暴露水平，为给药剂量调整提供参考。预期用途全文以产品说明书（IFU）草稿为准。",
+      "instrumentModels": [
+        "全自动生化分析仪（主波长 500–600 nm，具体以 IFU 为准）"
+      ],
+      "measuringRange": "1.5 – 30.0 ng/mL",
+      "domesticCertNo": null,
+      "domesticCertHolder": null,
+      "domesticCertValidUntil": null,
+      "ivdrClass": "C",
+      "classificationRuleNo": "Rule 3(j)（IVDR 附录 VIII）",
+      "classificationRationale": "按 IVDR 附录 VIII Rule 3(j) 论证：本产品用于治疗药物浓度监测，错误结果可能导致危及生命的患者管理决策（移植排斥或药物毒性），故按 C 类推进。该限定条件是否成立须由公告机构确认；若不能成立，将回落至 Rule 6（B 类）。",
+      "classificationConfirmedByNb": false,
+      "mode": "legacy",
+      "currentStageId": "S2",
+      "nextMilestoneId": "M-S1-06",
+      "riskFlagIds": [
+        "RF-legacy",
+        "RF-nb"
+      ],
+      "notes": "2021 年 CE 的法规依据（IVDD 或 IVDR）待以证书原件核实；过渡期资格与 2028-12-31 节点均为条件性结论。",
+      "existingCeBasis": null,
+      "existingCeYear": null
+    },
+    {
+      "id": "mpa",
+      "nameCn": "霉酚酸",
+      "nameEn": "Mycophenolic Acid",
+      "abbreviations": [
+        "MPA"
+      ],
+      "methodology": "胶乳比浊法（乳胶增强免疫比浊法）",
+      "reactionMode": null,
+      "sampleTypes": [
+        "血浆（或按 IFU 声称）"
+      ],
+      "intendedUse": "用于定量测定人血浆（或按 IFU 声称）中的霉酚酸（Mycophenolic Acid）浓度，采用胶乳比浊法（乳胶增强免疫比浊法）在适用于该方法的生化分析仪上运行。监测结果用于治疗药物监测（TDM），辅助临床评估移植受者的药物暴露水平，为给药剂量调整提供参考。预期用途全文以产品说明书（IFU）草稿为准。",
+      "instrumentModels": [
+        "全自动生化分析仪（主波长 500–600 nm，具体以 IFU 为准）"
+      ],
+      "measuringRange": "0.5 – 15.0 mg/L",
+      "domesticCertNo": null,
+      "domesticCertHolder": null,
+      "domesticCertValidUntil": null,
+      "ivdrClass": "C",
+      "classificationRuleNo": "Rule 3(j)（IVDR 附录 VIII）",
+      "classificationRationale": "按 IVDR 附录 VIII Rule 3(j) 论证：本产品用于治疗药物浓度监测，错误结果可能导致危及生命的患者管理决策（移植排斥或药物毒性），故按 C 类推进。该限定条件是否成立须由公告机构确认；若不能成立，将回落至 Rule 6（B 类）。",
+      "classificationConfirmedByNb": false,
+      "mode": "legacy",
+      "currentStageId": "S2",
+      "nextMilestoneId": "M-S1-03",
+      "riskFlagIds": [
+        "RF-legacy",
+        "RF-nb"
+      ],
+      "notes": "2021 年 CE 的法规依据（IVDD 或 IVDR）待以证书原件核实；过渡期资格与 2028-12-31 节点均为条件性结论。",
+      "existingCeBasis": null,
+      "existingCeYear": null
+    },
+    {
+      "id": "cyclosporine",
+      "nameCn": "环孢霉素",
+      "nameEn": "Cyclosporine",
+      "abbreviations": [
+        "Cyclosporin A",
+        "CsA"
+      ],
+      "methodology": "胶乳比浊法（乳胶增强免疫比浊法）",
+      "reactionMode": null,
+      "sampleTypes": [
+        "EDTA 抗凝全血"
+      ],
+      "intendedUse": "用于定量测定人EDTA 抗凝全血中的环孢霉素（Cyclosporine）浓度，采用胶乳比浊法（乳胶增强免疫比浊法）在适用于该方法的生化分析仪上运行。监测结果用于治疗药物监测（TDM），辅助临床评估移植受者的药物暴露水平，为给药剂量调整提供参考。预期用途全文以产品说明书（IFU）草稿为准。",
+      "instrumentModels": [
+        "全自动生化分析仪（主波长 500–600 nm，具体以 IFU 为准）"
+      ],
+      "measuringRange": "50.0 – 800.0 ng/mL",
+      "domesticCertNo": null,
+      "domesticCertHolder": null,
+      "domesticCertValidUntil": null,
+      "ivdrClass": "C",
+      "classificationRuleNo": "Rule 3(j)（IVDR 附录 VIII）",
+      "classificationRationale": "按 IVDR 附录 VIII Rule 3(j) 论证：本产品用于治疗药物浓度监测，错误结果可能导致危及生命的患者管理决策（移植排斥或药物毒性），故按 C 类推进。该限定条件是否成立须由公告机构确认；若不能成立，将回落至 Rule 6（B 类）。",
+      "classificationConfirmedByNb": false,
+      "mode": "legacy",
+      "currentStageId": "S2",
+      "nextMilestoneId": "M-S1-06",
+      "riskFlagIds": [
+        "RF-legacy",
+        "RF-nb"
+      ],
+      "notes": "2021 年 CE 依据待核实；LC-MS/MS 溯源定值方案与不确定度评估方法已确认，但一级参考物质证书与赋值结果待补，为 4 款中方案进度最快者。",
+      "existingCeBasis": null,
+      "existingCeYear": null
+    }
+  ]
+}

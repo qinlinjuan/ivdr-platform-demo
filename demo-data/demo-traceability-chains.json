@@ -1,0 +1,160 @@
+{
+  "chains": [
+    {
+      "id": "TC-tacrolimus",
+      "productId": "tacrolimus",
+      "title": "他克莫司测定试剂盒 — 校准品溯源链",
+      "levels": [
+        {
+          "id": "L1",
+          "name": "SI 单位（物质的量浓度）",
+          "order": 1,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": false
+        },
+        {
+          "id": "L2",
+          "name": "一级参考物质 / 参考测量程序",
+          "order": 2,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": true
+        },
+        {
+          "id": "L3",
+          "name": "制造商主校准品",
+          "order": 3,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": true
+        },
+        {
+          "id": "L4",
+          "name": "产品校准品",
+          "order": 4,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": true
+        },
+        {
+          "id": "L5",
+          "name": "患者样本结果",
+          "order": 5,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": false
+        }
+      ],
+      "openQuestions": [
+        "他克莫司是否存在国际公认的一级参考物质或有证标准物质（CRM）？供应商是谁？纯度与定值方法是什么？",
+        "若无一级物质，制造商内部参考物质的定值方法是什么（例如 LC-MS/MS 定值）？互通性（CLSI EP14）做过没有？",
+        "校准品换批时如何做批间桥接（bridging）？旧批与新批的偏倚允收标准是多少？",
+        "2026-11 复核：本链仍有 3 级缺失且证书编号为空，产品卡不得宣称\"溯源链已完成\"。"
+      ]
+    },
+    {
+      "id": "TC-common",
+      "productId": "sirolimus",
+      "title": "雷帕霉素 / 霉酚酸 / 环孢霉素 — 溯源链结构模板（证书待逐款补）",
+      "levels": [
+        {
+          "id": "L1",
+          "name": "SI 单位（物质的量浓度）",
+          "order": 1,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": false
+        },
+        {
+          "id": "L2",
+          "name": "一级参考物质 / 参考测量程序",
+          "order": 2,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": true
+        },
+        {
+          "id": "L3",
+          "name": "制造商主校准品",
+          "order": 3,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": true
+        },
+        {
+          "id": "L4",
+          "name": "产品校准品",
+          "order": 4,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": true
+        },
+        {
+          "id": "L5",
+          "name": "患者样本结果",
+          "order": 5,
+          "materialName": null,
+          "certificateNo": null,
+          "assignmentMethod": null,
+          "uncertainty": null,
+          "uncertaintyUnit": null,
+          "validUntil": null,
+          "supplier": null,
+          "missing": false
+        }
+      ],
+      "openQuestions": [
+        "雷帕霉素、霉酚酸、环孢霉素是否各自存在一级参考物质或 CRM？",
+        "若无，各自内部参考物质的定值方法与互通性数据是什么？",
+        "各产品校准品换批的桥接标准是否统一？",
+        "2026-11 复核：本链仍有 3 级缺失且证书编号为空，产品卡不得宣称\"溯源链已完成\"。"
+      ]
+    }
+  ]
+}

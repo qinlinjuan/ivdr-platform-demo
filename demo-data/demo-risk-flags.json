@@ -1,0 +1,54 @@
+{
+  "riskFlags": [
+    {
+      "id": "RF-legacy",
+      "level": "high",
+      "title": "2021 年 CE 依据与过渡期资格待核实",
+      "detail": "2021 年 CE 究竟依据 IVDD 还是 IVDR，须以证书原件（证书编号、签发 NB、法规依据、有效期）核实。若为 IVDD 路径，还须确认前置条件：QMS 不晚于 2025-05-26 建立、C 类 NB 申请不晚于 2026-05-26 提交并签约；上述节点均已过去，资格存在丧失风险。2028-12-31 只有在资格成立时才成立。",
+      "source": "legacy-transition",
+      "relatedProductIds": "all",
+      "confirmed": false,
+      "linkTo": "/products"
+    },
+    {
+      "id": "RF-nb",
+      "level": "high",
+      "title": "公告机构与欧盟授权代表未定",
+      "detail": "公告机构申请日与签约日均未确认；C 类 legacy 的 NB 申请法定节点为 2026-05-26（已过），平台原计划 M-S1-07 排在 2026-10→12。须立即取得 NB 受理回执或改按全新 IVDR 路径重排。",
+      "source": "notified-body",
+      "relatedProductIds": "all",
+      "confirmed": false,
+      "linkTo": "/schedule"
+    },
+    {
+      "id": "RF-trace-tacro",
+      "level": "high",
+      "title": "溯源链上级参考物质来源待确认",
+      "detail": "他克莫司等免疫抑制剂是否存在国际公认一级参考物质或有证标准物质（CRM）、供应商与定值方法是什么，尚未确认。若无一级物质，制造商内部参考物质的定值方法与互通性数据（CLSI EP14）也需补齐。溯源链断在任何一级，整个性能验证的准确度声称不成立。",
+      "source": "traceability",
+      "relatedProductIds": "tacrolimus",
+      "confirmed": false,
+      "linkTo": "/traceability"
+    },
+    {
+      "id": "RF-class",
+      "level": "medium",
+      "title": "C 类分类论证尚未获公告机构确认",
+      "detail": "4 款已按 IVDR 附录 VIII Rule 3(j) 写入规则号，但\"错误结果导致危及生命决策\"这一限定条件须逐款成文并由公告机构确认；若不成立将回落 Rule 6（B 类）。",
+      "source": "classification",
+      "relatedProductIds": "all",
+      "confirmed": false,
+      "linkTo": "/products"
+    },
+    {
+      "id": "RF-reg",
+      "level": "low",
+      "title": "法规版本需持续跟进",
+      "detail": "MDCG 2020-16 rev.5 已于 2026-09-09 发布并已收录，rev.4 标记 superseded；法规库按每周一次人工检查更新，不设自动抓取。",
+      "source": "regulation",
+      "relatedProductIds": "all",
+      "confirmed": true,
+      "linkTo": "/regulations"
+    }
+  ]
+}
